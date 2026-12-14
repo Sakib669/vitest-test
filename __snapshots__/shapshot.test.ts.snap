@@ -1,0 +1,9 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`toUpperCase  > HELLO 1`] = `"HELLO"`;
+
+exports[`toUpperCase  > HELLO 2`] = `"HELLO"`;
+
+exports[`toUpperCase  > VITEST 1`] = `"VITEST"`;
+
+exports[`toUpperCase  > WORLD 1`] = `"WORLD"`;
